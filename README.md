@@ -31,5 +31,7 @@ python backend/simulator.py
 streamlit run dashboard/app.py
 
 ## Dataset
-Due to GitHub size limits, the dataset is not included.
-Synthetic transactions are generated using the simulator.
+The original dataset is not included due to size limitations.
+You can download it from:
+https://www.kaggle.com/datasets/ealaxi/paysim1
+Alternatively, the system includes a built-in simulator for real-time transaction generation.
