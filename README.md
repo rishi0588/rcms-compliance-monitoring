@@ -29,3 +29,7 @@ python backend/simulator.py
 
 ### Dashboard
 streamlit run dashboard/app.py
+
+## Dataset
+Due to GitHub size limits, the dataset is not included.
+Synthetic transactions are generated using the simulator.
